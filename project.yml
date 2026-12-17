@@ -1,0 +1,13 @@
+name: Nector
+options: {bundleIdPrefix: app.nector}
+targets:
+  Nector:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - App
+      - {path: Web, type: folder}
+    info:
+      path: App/Info.plist
+      properties: {UILaunchScreen: {}, CFBundleDisplayName: Nector}

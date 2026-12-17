@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{--acc:#f4a524}*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#131514;color:#eee;font:15px system-ui}
+body{display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{flex:1;overflow:auto;padding:14px}iframe{border:0;width:100%;height:100%}
+input,select,button{font:inherit;width:100%;padding:11px;margin:5px 0;border-radius:8px;border:1px solid #333;background:#0e1113;color:#eee}
+button.go{background:var(--acc);color:#14100a;font-weight:700;border:0}
+nav{display:flex;overflow-x:auto}nav button{width:auto;margin:2px;font-size:13px}nav .on{color:var(--acc)}
+.card{background:#171a1c;border:1px solid #333;border-radius:14px;padding:14px;margin:10px 0}
+.dot{display:inline-block;width:30px;height:30px;border-radius:50%;margin:5px}h1{font-family:Georgia;font-weight:400}a{color:var(--acc)}
+</style></head><body><main id="m"></main><iframe id="term" hidden></iframe><nav id="nav"></nav>
+<script src="accent.js"></script><script src="data.js"></script><script src="markets.js"></script><script src="signals.js"></script><script src="app.js"></script></body></html>
